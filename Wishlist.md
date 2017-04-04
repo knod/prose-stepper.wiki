@@ -24,6 +24,7 @@ _Improvements brainstorms_
 - Should [0, 0, 0] mean get the current fragment, or get the first fragment in the current word?
 - As for sentences, should a change value of -1 for a word ([0, -1, 0]) first go to the start of the current word (when in the middle of that word), or should it go to the previous word?
 - When `state.minSeparatorLength` is changed to null, should this object use the last valid `state.minSeparatorLength` value or its own original default value?
+- Allow setting/changing of `state` object after creation?
 
 ## Code Improvements
 - Refactor `._stepFragment()` so that `.rawWord` isn't changed invisibly

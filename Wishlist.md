@@ -11,6 +11,7 @@ _Improvements brainstorms_
 - Config to loop infinitely - backwards to end or forwards to start
   - Some suggest backwards only available on first call
 - Config for no limit on fragment increment at word boundary (right now, moving forward 100 fragments only moves forward one word). Would this lead to unexpected behavior?
+- Config for -1 at any parent array level to go back to start of array (if needed) before going to the previous sibling array
 - Explicit way to get to start of specific array level if desired
   - Reset nested arrays to first position when sent to the start of a specific array level?
   - Config for creating those jumps automatically in backward navigation (as is now the case for sentences)?
